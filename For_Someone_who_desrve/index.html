@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152f">
+<title>Для Алины ✦</title>
+<style>
+:root{
+  --night:#061329;--navy:#0b2042;--blue:#173765;--lav:#b9b8ff;
+    --lilac:#d8caff;--pink:#f1bfdc;--cream:#fff5ed;--muted:#c5cce0;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--night);color:var(--cream);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-2;background:
+    radial-gradient(ellipse at 18% 12%,#253c70 0,transparent 35%),
+    radial-gradient(ellipse at 85% 40%,#251e50 0,transparent 38%),
+    linear-gradient(145deg,#07152f,#0a1c39 55%,#111536)}
+    a{color:inherit}
+    .stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+    .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.65;box-shadow:0 0 9px 2px #c8d8ff;animation:twinkle 3s ease-in-out infinite alternate}
+    @keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:.9;transform:scale(1.35)}}
+    @keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-13px) rotate(4deg)}}
+    @keyframes appear{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes glow{0%,100%{text-shadow:0 0 16px #b7b9ff55}50%{text-shadow:0 0 30px #d5c7ff99}}
+    .wrap{width:min(1080px,90%);margin:auto}
+    nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;color:#d9def1;font-size:13px;letter-spacing:2px;text-transform:uppercase}
+    .brand{font-style:italic;letter-spacing:1px;color:#f5d9f0;font-size:17px;text-transform:none}
+    .nav-note{opacity:.65}
+    .hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:65px 0 90px;position:relative}
+    .hero-inner{max-width:780px;animation:appear 1.2s ease both}
+    .eyebrow{font-family:Arial,sans-serif;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#c6c7f7;margin-bottom:25px}
+    .hero h1{font-size:clamp(64px,13vw,132px);font-weight:400;line-height:.95;margin:0;color:#fff4f5;letter-spacing:-4px;animation:glow 5s infinite}
+    .hero h1 span{display:block;font-size:.29em;letter-spacing:5px;font-style:italic;color:#d8caff;margin:22px 0 0}
+    .hero p{max-width:550px;margin:32px auto 0;color:#d0d6e8;font-size:clamp(17px,2.4vw,21px);line-height:1.75}
+    .scroll{display:inline-block;margin-top:45px;text-decoration:none;color:#d8caff;font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}
+    .scroll:after{content:"↓";display:block;font-size:20px;margin-top:12px}
+    .floating-flower{position:absolute;width:110px;opacity:.7;filter:drop-shadow(0 0 18px #b9aaff55);animation:float 7s ease-in-out infinite}
+    .flower-left{left:5%;top:22%;transform:rotate(-18deg)}
+    .flower-right{right:5%;bottom:18%;width:85px;animation-delay:-3s}
+    section{padding:90px 0}
+    .section-kicker{text-align:center;font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#b9b8ff;margin-bottom:18px}
+    h2{font-size:clamp(34px,6vw,56px);font-weight:400;text-align:center;margin:0 0 22px;color:#fff0f4}
+    .lead{text-align:center;max-width:650px;margin:0 auto 48px;color:var(--muted);font-size:18px;line-height:1.8}
+    .panel{background:linear-gradient(135deg,#ffffff0d,#b9b8ff0b);border:1px solid #d5d9ff25;border-radius:24px;padding:clamp(25px,5vw,48px);box-shadow:0 20px 70px #0003;backdrop-filter:blur(8px)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .note{padding:28px;border-radius:18px;background:#ffffff08;border:1px solid #ffffff12}
+    .note .symbol{font-size:28px;margin-bottom:15px}
+    .note h3{font-size:23px;font-weight:400;margin:0 0 12px;color:#f4dff2}
+    .note p{font-size:16px;line-height:1.75;color:#cbd2e5;margin:0}
+    .birth{text-align:center;margin-top:22px;padding:28px;border-radius:18px;background:linear-gradient(110deg,#8e83ce20,#e9b9d520);border:1px solid #d6c6ff35}
+    .birth .date{font-size:clamp(38px,8vw,64px);letter-spacing:5px;color:#f5d9f0}
+    .birth small{display:block;margin-top:10px;font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#c7c9e6}
+    .aster-section{position:relative}
+    .aster-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:45px}
+    .aster-art{min-height:330px;display:grid;place-items:center;position:relative}
+    .aster-art svg{width:min(290px,85%);filter:drop-shadow(0 0 28px #b6a8ff55);animation:float 8s ease-in-out infinite}
+    .aster-copy h3{font-size:32px;font-weight:400;color:#f3d9ef;margin:0 0 18px}
+    .aster-copy p{font-size:17px;line-height:1.9;color:#cbd2e5}
+    .quote{font-size:22px!important;font-style:italic;color:#e5d7ff!important;border-left:2px solid #b9aaff;padding-left:20px;margin-top:25px}
+    .theatre{overflow:hidden;position:relative}
+    .stage{margin-top:42px;border-radius:20px;min-height:280px;display:flex;align-items:center;justify-content:center;text-align:center;padding:45px 25px;position:relative;overflow:hidden;
+    background:linear-gradient(90deg,#351b42 0%,#101b3b 18%,#101b3b 82%,#351b42 100%);border:1px solid #e6c6ff2b;box-shadow:inset 0 0 70px #0008}
+    .stage:before,.stage:after{content:"";position:absolute;top:0;bottom:0;width:14%;background:repeating-linear-gradient(90deg,#6e3156,#6e3156 12px,#4c2349 24px);opacity:.48}
+    .stage:before{left:0;clip-path:polygon(0 0,100% 0,72% 100%,0 100%)}
+    .stage:after{right:0;clip-path:polygon(0 0,100% 0,100% 100%,28% 100%)}
+    .stage-content{position:relative;z-index:1;max-width:600px}
+    .stage-content .tiny{font:10px Arial,sans-serif;letter-spacing:4px;color:#d8caff}
+    .stage-content h3{font-size:clamp(29px,5vw,46px);font-weight:400;margin:18px 0;color:#fff0f4}
+    .stage-content p{color:#d1d6e8;line-height:1.8;font-size:16px}
+    .curtain-line{height:1px;width:70px;background:#c9b9ff;margin:20px auto}
+    .final-card{text-align:center;padding:65px 25px}
+    .final-card .heart{font-size:34px;color:#f3bddd;animation:glow 3s infinite}
+    .final-card p{max-width:610px;margin:22px auto;color:#d0d6e8;font-size:19px;line-height:1.9}
+    .signature{font-style:italic;color:#e6c8ed;font-size:23px;margin-top:30px}
+    footer{text-align:center;padding:28px 0 45px;color:#8792b2;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:700px){
+     nav{padding:20px 0}.nav-note{display:none}.hero{min-height:82vh;padding:50px 0}
+      .floating-flower{width:65px;opacity:.42}.flower-left{left:1%;top:14%}.flower-right{right:2%;bottom:12%;width:60px}
+       section{padding:65px 0}.about-grid,.aster-layout{grid-template-columns:1fr;gap:15px}
+        .aster-art{min-height:230px;order:0}.aster-copy{order:1}
+         .lead{font-size:16px}.note p,.aster-copy p{font-size:15px}
+          .stage{min-height:310px;padding:35px 20px}
+          }
+          @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+          </style>
+          </head>
+          <body>
+          <div class="stars" id="stars" aria-hidden="true"></div>
+          <div class="wrap">
+          <nav><div class="brand">✦ маленькая история</div><div class="nav-note">создано с теплом</div></nav>
+          <main>
+          <header class="hero">
+          <svg class="floating-flower flower-left" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 60)" fill="#c6b8ff"><ellipse rx="8" ry="29" cy="-22"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(45)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(90)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(135)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(180)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(225)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(270)"/><ellipse rx="8" ry="29" cy="-22" transform="rotate(315)"/><circle r="13" fill="#f2d89a"/></g></svg>
+          <div class="hero-inner">
+          <div class="eyebrow">небольшое посвящение одному человеку</div>
+          <h1>Алина<span>и немного волшебства вокруг неё</span></h1>
+          <p>Есть люди, которые делают этот мир чуточку красивее просто тем, что в нём есть. Кажется, ты как раз из таких.</p>
+          <a class="scroll" href="#story">листай дальше</a>
+          </div>
+          <svg class="floating-flower flower-right" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60 60)" fill="#e7b9dc"><ellipse rx="7" ry="28" cy="-21"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(45)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(90)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(135)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(180)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(225)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(270)"/><ellipse rx="7" ry="28" cy="-21" transform="rotate(315)"/><circle r="12" fill="#f1d59a"/></g></svg>
+          </header>
+
+          <section id="story">
+          <div class="section-kicker reveal">глава первая · о тебе</div>
+          <h2 class="reveal">Несколько важных фактов</h2>
+          <p class="lead reveal">Хотя, если честно, никакого списка не хватит, чтобы описать человека целиком.</p>
+          <div class="panel reveal">
+          <div class="about-grid">
+          <div class="note"><div class="symbol">✧</div><h3>Имя с характером</h3><p>Алина — имя, в котором есть мягкость, изящество и своя особенная мелодия. Его приятно произносить, и оно запоминается.</p></div>
+          <div class="note"><div class="symbol">🎭</div><h3>Искусство быть собой</h3><p>Ты умеешь проживать истории, чувствовать эмоции и наполнять сцену жизнью. Это особенный талант — дарить другим целый мир через искусство.</p></div>
+          </div>
+          <div class="birth"><div class="date">03 · 03 · 2003</div><small>день, когда мир стал чуточку интереснее</small></div>
+          </div>
+          </section>
+
+          <section class="aster-section">
+          <div class="section-kicker reveal">глава вторая · символ</div>
+          <h2 class="reveal">Цветок по имени Алина</h2>
+          <p class="lead reveal">У каждого человека есть что-то, что напоминает о нём. И пусть здесь это будут астры.</p>
+          <div class="aster-layout panel reveal">
+          <div class="aster-art">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Иллюстрация сиреневой астры">
+          <defs><radialGradient id="petal" cx="50%" cy="35%"><stop stop-color="#f0ddff"/><stop offset="1" stop-color="#8f83dc"/></radialGradient><radialGradient id="center"><stop stop-color="#fff0b0"/><stop offset="1" stop-color="#d89c55"/></radialGradient></defs>
+          <g transform="translate(150 145)" fill="url(#petal)" stroke="#d8caff" stroke-width=".7">
+          <g id="petals"><ellipse rx="12" ry="67" cy="-40"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(22.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(45)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(67.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(90)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(112.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(135)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(157.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(180)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(202.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(225)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(247.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(270)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(292.5)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(315)"/><ellipse rx="12" ry="67" cy="-40" transform="rotate(337.5)"/></g>
+          <circle r="25" fill="url(#center)" stroke="#ffe8b5" stroke-width="2"/>
+          <g fill="#fff1c8" opacity=".8"><circle cx="-8" cy="-5" r="2"/><circle cx="7" cy="8" r="2"/><circle cx="9" cy="-8" r="2"/><circle cx="-5" cy="10" r="2"/><circle cx="0" cy="0" r="2"/></g>
+          </g>
+          <path d="M150 210 Q145 250 120 282 M150 230 Q178 252 192 278" fill="none" stroke="#719c91" stroke-width="4" stroke-linecap="round"/>
+          <path d="M139 245 Q105 224 95 244 Q111 264 139 245 M166 252 Q197 225 211 242 Q202 265 166 252" fill="#789f91" stroke="#a9c5a5" stroke-width="1"/>
+          </svg>
+          </div>
+          <div class="aster-copy">
+          <h3>Астры — маленькие звёзды земли</h3>
+          <p>Их название связывают со звездой. Они бывают нежными и яркими, скромными и удивительно выразительными. И в этом есть что-то очень красивое.</p>
+          <p class="quote">«Пусть в твоей жизни всегда находится место для цветов, вдохновения и маленьких чудес».</p>
+          </div>
+          </div>
+          </section>
+
+          <section class="theatre">
+          <div class="section-kicker reveal">глава третья · твоя сцена</div>
+          <h2 class="reveal">Мир — это сцена</h2>
+          <p class="lead reveal">А у тебя есть редкая возможность делать его немного другим.</p>
+          <div class="stage reveal">
+          <div class="stage-content">
+          <div class="tiny">СЕГОДНЯ В ГЛАВНОЙ РОЛИ</div>
+          <div class="curtain-line"></div>
+          <h3>Алина</h3>
+          <p>За талант чувствовать, смелость перевоплощаться и способность рассказывать истории так, чтобы зритель на мгновение забывал обо всём остальном.</p>
+          <div class="curtain-line"></div>
+          <div class="tiny">АПЛОДИСМЕНТЫ — ТЕБЕ</div>
+          </div>
+          </div>
+          </section>
+
+          <section>
+          <div class="section-kicker reveal">последняя глава · от души</div>
+          <div class="panel final-card reveal">
+          <div class="heart">♡</div>
+          <h2>И напоследок…</h2>
+          <p>Алина, пусть у тебя будет побольше поводов улыбаться, людей, рядом с которыми можно быть собой, ролей, о которых мечтаешь, и цветов — не только в вазе, но и вокруг, в каждом дне.</p>
+          <p>Не переставай быть собой. В этом уже есть что-то по-настоящему прекрасное.</p>
+          <div class="signature">С теплом и улыбкой ✦</div>
+          </div>
+          </section>
+          </main>
+          <footer>сделано с вниманием к деталям · для Алины</footer>
+          </div>
+          <script>
+          const stars=document.getElementById('stars');
+          for(let i=0;i<95;i++){
+           const s=document.createElement('i');s.className='star';
+            s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+             s.style.animationDelay=(Math.random()*4)+'s';
+              s.style.opacity=(.2+Math.random()*.6).toFixed(2);
+               const size=(1+Math.random()*2.2);s.style.width=size+'px';s.style.height=size+'px';
+                stars.appendChild(s);
+                }
+                const observer=new IntersectionObserver(entries=>{
+                 entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
+                 },{threshold:.12});
+                 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+                 </script>
+                 </body>
+                 </html>
+                 
