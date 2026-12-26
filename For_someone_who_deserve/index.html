@@ -20,6 +20,12 @@
     linear-gradient(145deg,#07152f,#0a1c39 55%,#111536)}
     a{color:inherit}
     .stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}
+    /* Мягкий снегопад поверх страницы */
+    .snowfall{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20}
+    .snowflake{position:absolute;top:-12vh;left:var(--left);color:#f5f8ff;line-height:1;
+      font-size:var(--size);opacity:var(--opacity);text-shadow:0 0 12px #c9e6ffbb;
+      animation:snow-fall var(--duration) linear var(--delay) infinite;will-change:transform}
+    @keyframes snow-fall{from{transform:translate3d(0,-12vh,0) rotate(0deg)}to{transform:translate3d(var(--drift),112vh,0) rotate(340deg)}}
     .star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.65;box-shadow:0 0 9px 2px #c8d8ff;animation:twinkle 3s ease-in-out infinite alternate}
     @keyframes twinkle{from{opacity:.15;transform:scale(.7)}to{opacity:.9;transform:scale(1.35)}}
     @keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-13px) rotate(4deg)}}
@@ -73,6 +79,7 @@
     .curtain-line{height:1px;width:70px;background:#c9b9ff;margin:20px auto}
     .final-card{text-align:center;padding:65px 25px}
     .final-card .heart{font-size:34px;color:#f3bddd;animation:glow 3s infinite}
+    .final-card .holiday-mark{font:11px Arial,sans-serif;letter-spacing:5px;color:#d9eaff;margin:0 auto 18px;text-transform:uppercase}
     .final-card p{max-width:610px;margin:22px auto;color:#d0d6e8;font-size:19px;line-height:1.9}
     .signature{font-style:italic;color:#e6c8ed;font-size:23px;margin-top:30px}
     footer{text-align:center;padding:28px 0 45px;color:#8792b2;font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
@@ -91,6 +98,7 @@
           </head>
           <body>
           <div class="stars" id="stars" aria-hidden="true"></div>
+          <div class="snowfall" id="snowfall" aria-hidden="true"></div>
           <div class="wrap">
           <nav><div class="brand">✦ маленькая история</div><div class="nav-note">создано с теплом</div></nav>
           <main>
@@ -163,10 +171,11 @@
           <div class="section-kicker reveal">последняя глава · от души</div>
           <div class="panel final-card reveal">
           <div class="heart">♡</div>
+          <div class="holiday-mark">✧ зимнее пожелание ✧</div>
           <h2>И напоследок…</h2>
-          <p>Алина, пусть у тебя будет побольше поводов улыбаться, людей, рядом с которыми можно быть собой, ролей, о которых мечтаешь, и цветов — не только в вазе, но и вокруг, в каждом дне.</p>
-          <p>Не переставай быть собой. В этом уже есть что-то по-настоящему прекрасное.</p>
-          <div class="signature">С теплом и улыбкой ✦</div>
+          <p>Алина, пусть наступающий Новый год будет похож на добрую зимнюю сказку: с неожиданными радостями, красивыми моментами, вдохновением, новыми ролями и людьми, рядом с которыми тепло даже в самый морозный день.</p>
+          <p>Пусть сбывается то, о чём ты пока только мечтаешь, пусть каждый месяц приносит что-нибудь хорошее, а поводов улыбаться будет гораздо больше, чем снежинок за окном. И, конечно, не переставай быть собой — в этом уже есть что-то по-настоящему прекрасное.</p>
+          <div class="signature">С наступающим Новым годом! ✦<br>С теплом и улыбкой</div>
           </div>
           </section>
           </main>
@@ -181,6 +190,23 @@
               s.style.opacity=(.2+Math.random()*.6).toFixed(2);
                const size=(1+Math.random()*2.2);s.style.width=size+'px';s.style.height=size+'px';
                 stars.appendChild(s);
+                }
+                // Ненавязчивые снежинки разного размера и скорости.
+                const snow=document.getElementById('snowfall');
+                const snowSymbols=['❄','❅','❆','✧'];
+                const snowCount=window.matchMedia('(max-width: 700px)').matches?26:42;
+                for(let i=0;i<snowCount;i++){
+                  const flake=document.createElement('span');
+                  flake.className='snowflake';
+                  flake.textContent=snowSymbols[Math.floor(Math.random()*snowSymbols.length)];
+                  const duration=12+Math.random()*14;
+                  flake.style.setProperty('--left',(Math.random()*100)+'%');
+                  flake.style.setProperty('--size',(9+Math.random()*13)+'px');
+                  flake.style.setProperty('--opacity',(0.22+Math.random()*0.5).toFixed(2));
+                  flake.style.setProperty('--duration',duration+'s');
+                  flake.style.setProperty('--delay',(-Math.random()*duration)+'s');
+                  flake.style.setProperty('--drift',((Math.random()*120)-60)+'px');
+                  snow.appendChild(flake);
                 }
                 const observer=new IntersectionObserver(entries=>{
                  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}});
